@@ -1,6 +1,5 @@
-.
-
 📊 Zomato Restaurant Data Analysis Dashboard
+
 📌 Project Overview
 
 This project focuses on analyzing Zomato restaurant data to uncover meaningful insights into customer behavior, restaurant performance, and service preferences. By transforming raw data into an interactive dashboard, we aimed to support data-driven decision-making for the food service industry.
